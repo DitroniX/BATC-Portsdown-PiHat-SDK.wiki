@@ -1,3 +1,5 @@
+[Read the project updates](Updates).
+
 Welcome to the BATC-Portsdown-PiHat-SDK wiki!
 
 Preliminary Information
