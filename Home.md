@@ -1,11 +1,9 @@
-[Read the project updates](Updates).
-
 Welcome to the BATC-Portsdown-PiHat-SDK wiki!
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Code docs](https://docs.ditronix.net/code/BATC-Portsdown-PiHat-SDK/) · [GitHub Wiki](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/wiki) · [Discussions](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/discussions)
+[Code docs](https://docs.ditronix.net/code/BATC-Portsdown-PiHat-SDK/) · [GitHub Wiki](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/wiki/Updates) · [Discussions](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/discussions)
 <!-- /ditronix-guide-links -->
 
 Preliminary Information

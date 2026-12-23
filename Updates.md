@@ -1,5 +1,9 @@
 # Updates to the BATC Portsdown PiHat project
 
+<!-- ditronix-updates-introduction -->
+This page tracks updates to BATC Portsdown PiHat, including board revisions, releases and availability.
+<!-- /ditronix-updates-introduction -->
+
 [Back to the wiki home](Home)
 
 ## Latest updates
