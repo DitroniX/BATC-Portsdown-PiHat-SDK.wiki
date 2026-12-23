@@ -1,10 +1,26 @@
-Welcome to the BATC-Portsdown-PiHat-SDK wiki!
+# BATC Portsdown PiHat
+
+<!-- ditronix-project-overview -->
+This repository documents the discontinued BATC Portsdown Raspberry Pi PiHat evaluation board and its control interfaces.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Code docs](https://docs.ditronix.net/code/BATC-Portsdown-PiHat-SDK/) · [GitHub Wiki](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/wiki/Updates) · [Discussions](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Status | Evaluation board; no longer supported. |
+| Host | Raspberry Pi PiHat SDK for the Portsdown project. |
+| Power | Documented 12 V supply arrangement. |
+| Control | Isolated GPIO and transmitter power-amplifier control interfaces. |
+| Resources | Retained board documentation and code examples. |
+<!-- /ditronix-project-at-a-glance -->
 
 Preliminary Information
 
